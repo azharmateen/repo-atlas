@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "repo-atlas"
+version = "0.1.0"
+description = "Visualize any codebase as a 3D city. Files become buildings, directories become neighborhoods."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [{name = "repo-atlas contributors"}]
+keywords = ["visualization", "codebase", "3d", "threejs", "architecture", "cli"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = [
+    "click>=8.0",
+    "rich>=13.0",
+    "jinja2>=3.1",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "pytest-cov"]
+
+[project.scripts]
+repo-atlas = "repo_atlas.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["repo_atlas*"]
+
+[tool.setuptools.package-data]
+repo_atlas = ["templates/*.html"]
