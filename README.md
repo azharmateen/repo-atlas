@@ -1,5 +1,8 @@
 # repo-atlas
 
+[![Built with Claude Code](https://img.shields.io/badge/Built%20with-Claude%20Code-blue?logo=anthropic&logoColor=white)](https://claude.ai/code)
+
+
 > Visualize any codebase as a 3D city. Files become buildings, directories become neighborhoods.
 
 [![PyPI](https://img.shields.io/pypi/v/repo-atlas)](https://pypi.org/project/repo-atlas/)
